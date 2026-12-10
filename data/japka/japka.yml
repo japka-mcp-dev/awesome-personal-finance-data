@@ -1,0 +1,8 @@
+name: "Japka"
+description: "Japka is a private expense tracker for iPhone and Android that works without a bank login. You add expenses by hand, or on Android let it pick up payments from bank notifications. Premium adds an AI assistant that runs on the phone and answers questions offline, shared feeds for up to 5 people, and a read-only MCP connector for ChatGPT, Claude and other AI chats."
+source_url: "https://japka-app.com/"
+category: "Expense Trackers"
+tags: ["freemium", "expense-tracking", "manual-entry", "mobile", "shared-budgets", "subscriptions"]
+icon_url: "https://japka-app.com/icon-512.png"
+markdown: "## Pricing\n\nFreemium. Free to download on iPhone and Android, with an optional Premium subscription.\n\n## Features\n\n- No bank login: manual entry, or automatic payment detection from bank notifications (Android).\n- Recurring payments, subscriptions and installments, with a list of upcoming bills.\n- Weekly, monthly and yearly spending limits and income goals.\n- Premium: an AI assistant that runs on the phone (Gemma) and works offline.\n- Premium: shared feeds for up to 5 people.\n- Premium: read-only MCP connector (`https://japka-app.com/mcp`, OAuth) for ChatGPT, Claude, Gemini, Grok and Perplexity.\n\nClosed source.\n\n## Links\n\n- Website: <https://japka-app.com/>\n- Guides: <https://japka-app.com/guides>\n"
+updated_at: "2026-12-10 12:00"
